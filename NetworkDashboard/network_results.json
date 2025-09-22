@@ -1,0 +1,362 @@
+[
+    {
+        "timestamp": "18:35:30",
+        "ping": 21.15,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:35:31",
+        "ping": 18.98,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:35:31",
+        "ping": 17.94,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:35:31",
+        "ping": 19.29,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:35:32",
+        "ping": 15.41,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:35:32",
+        "ping": 17.05,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:35:32",
+        "ping": 16.36,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:35:32",
+        "ping": 18.31,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:35:33",
+        "ping": 12.68,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:35:33",
+        "ping": 18.81,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:35:33",
+        "ping": 18.22,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:35:33",
+        "ping": 13.08,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:35:47",
+        "ping": 13.85,
+        "download": 15.54,
+        "upload": 9.93
+    },
+    {
+        "timestamp": "18:35:48",
+        "ping": 21.12,
+        "download": 8.45,
+        "upload": 10.35
+    },
+    {
+        "timestamp": "18:35:48",
+        "ping": 24.31,
+        "download": 7.86,
+        "upload": 9.91
+    },
+    {
+        "timestamp": "18:35:54",
+        "ping": 23.7,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:35:54",
+        "ping": 17.38,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:35:55",
+        "ping": 12.41,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:35:55",
+        "ping": 15.03,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:35:59",
+        "ping": 19.07,
+        "download": 11.45,
+        "upload": 11.73
+    },
+    {
+        "timestamp": "18:36:19",
+        "ping": 17.13,
+        "download": 18.76,
+        "upload": 19.72
+    },
+    {
+        "timestamp": "18:43:25",
+        "ping": 18.24,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:43:26",
+        "ping": 18.59,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:43:26",
+        "ping": 19.1,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:43:26",
+        "ping": 15.36,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:43:26",
+        "ping": 18.77,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:43:26",
+        "ping": 19.83,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:43:27",
+        "ping": 18.76,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:43:27",
+        "ping": 15.07,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:43:27",
+        "ping": 14.35,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:43:27",
+        "ping": 14.39,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:43:27",
+        "ping": 30.81,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:43:28",
+        "ping": 17.87,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "18:43:52",
+        "ping": 18.26,
+        "download": 38.93,
+        "upload": 34.64
+    },
+    {
+        "timestamp": "19:06:43",
+        "ping": 17.56,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "19:06:43",
+        "ping": 18.85,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "19:06:44",
+        "ping": 26.29,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "19:06:44",
+        "ping": 17.16,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "19:06:44",
+        "ping": 16.0,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "19:06:44",
+        "ping": 13.94,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "19:06:44",
+        "ping": 21.62,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "19:06:45",
+        "ping": 18.34,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "19:06:45",
+        "ping": 12.96,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "19:07:08",
+        "ping": 14.48,
+        "download": 45.59,
+        "upload": 36.03
+    },
+    {
+        "timestamp": "08:45:25",
+        "ping": 37.52,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "08:45:26",
+        "ping": 23.82,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "08:45:26",
+        "ping": 21.88,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "08:45:26",
+        "ping": 18.3,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "08:45:50",
+        "ping": 18.79,
+        "download": 83.48,
+        "upload": 28.91
+    },
+    {
+        "timestamp": "08:45:57",
+        "ping": 20.8,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "08:45:57",
+        "ping": 17.82,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "08:45:58",
+        "ping": 17.15,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "08:45:59",
+        "ping": 23.08,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "08:45:59",
+        "ping": 17.6,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "08:46:00",
+        "ping": 19.23,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "08:46:00",
+        "ping": 20.02,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "08:46:01",
+        "ping": 16.07,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "08:46:01",
+        "ping": 19.78,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "08:46:01",
+        "ping": 20.69,
+        "download": 0,
+        "upload": 0
+    },
+    {
+        "timestamp": "08:46:02",
+        "ping": 16.62,
+        "download": 0,
+        "upload": 0
+    }
+]
